@@ -289,3 +289,9 @@ h2 {
     margin-top: -2.5rem;
     margin-bottom: -0.8rem;
 }
+
+.description {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12rem;
+}
