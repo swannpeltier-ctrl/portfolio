@@ -125,7 +125,7 @@ a {
 }
 
 .hero-subtil{
-    color: #c084fc;;
+    color: #c084fc;
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
     font-weight: 700;
@@ -164,7 +164,7 @@ main {
 
 .barre {
     border-bottom: 1px solid #ffffff12;
-    margin: 50px 0;
+    margin: 70px 0;
 }
 
 .projets {
@@ -188,36 +188,39 @@ main {
 }
 
 .project-art {
-    height: 190px;
+    height: 250px;
     display: grid;
     place-items: center;
     background: radial-gradient(circle at 50% 40%, #56317b, #171020 62%, #0d0b11);
-    font-size: 2rem;
     font-weight: 900;
     letter-spacing: -.06em;
     color: #c9c3d1;
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .project-art-2 {
-    height: 190px;
+    height: 250px;
     display: grid;
     place-items: center;
     background: radial-gradient(circle at 50% 40%, #65402b, #19121a 65%, #0d0b11);    
-    font-size: 2rem;
     font-weight: 900;
     letter-spacing: -.06em;
     color: #c9c3d1;
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .project-art-3 {
-    height: 190px;
+    height: 250px;
     display: grid;
     place-items: center;
     background: radial-gradient(circle at 50% 40%, #343c5e, #11131d 65%, #0d0b11);    
-    font-size: 2rem;
     font-weight: 900;
     letter-spacing: -.06em;
     color: #c9c3d1;
+    font-size: 3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .card-body {
@@ -249,4 +252,40 @@ main {
     border: 1px solid #6b3d8d77;
     border-radius: 99px;
     padding: 4px 9px;
+}
+
+.selection{
+    color:#c084fc;
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-family: "Outfit", sans-serif;
+}
+
+h2 {
+    color: #c9c3d1;
+    font-size: 3.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 0rem;
+}
+
+.competences {
+    color: #c9c3d1;
+    border: 1px solid #292431;
+    background-color: #121018;
+    border-radius: 10px;
+    padding: 1rem;
+    width: fit-content;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: auto;
+    font-size: 1.3rem;
+
+}
+
+.outils {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: -2.5rem;
+    margin-bottom: -0.8rem;
 }
