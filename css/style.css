@@ -1,0 +1,252 @@
+
+
+header{
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ffffff12;
+    background: #09080D;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 2.5%;
+    z-index: 1000;
+}
+
+.logo{
+    font-weight: bold;
+    color: white;
+    font-size: 1.5rem;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    border: 2px solid #c9c3d1;
+    border-radius: 3px;
+    padding: 3px;
+}
+
+a{
+    color: #c9c3d1;
+}
+nav {
+    font-size: .9rem;
+    gap: 32px;
+    display: flex;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border-radius: 99px;
+    background: linear-gradient(110deg, #c084fc, #9333ea);
+    color: #160c20;
+    font-weight: 750;
+    box-shadow: 0 8px 34px #9333ea35;
+}
+
+.btn:hover{
+    color: #c9c3d1;
+}
+
+.textlink{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border-radius: 99px;    
+    font-weight: 750;
+    box-shadow: 0 8px 34px #9333ea35;
+    border: 2px solid  #9333ea;
+
+}
+
+.textlink:hover{
+    color: #9333ea;
+}
+
+.etudiant{
+    color: #c9c3d1;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: #9333ea;
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 8px;
+}
+
+.hero {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.gradient {
+    background: linear-gradient(100deg, #d8b4fe, #9333ea 65%, #c084fc);
+    background-clip: text;
+    color: transparent;
+}
+
+h1 {
+    color: #c9c3d1;
+    font-size: 6rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 0.9;
+    
+}
+
+body {
+    margin: 0;
+    background-color: #09080D;
+    background-image: radial-gradient(
+        ellipse at 80% 30%,
+        rgba(147, 51, 234, 0.10),
+        transparent 55%
+    );
+}
+
+.hero-description {
+    color: #c9c3d1;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero-subtil{
+    color: #c084fc;;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    margin-top: 4rem;
+    margin-bottom: -2.5rem;
+}
+
+main {
+  width: 95%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+main {
+  padding-top: 82px;
+}
+
+.hero {
+  width: 100%;
+}
+
+.hero img {
+  width: 700px;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 32px;
+}
+
+.barre {
+    border-bottom: 1px solid #ffffff12;
+    margin: 50px 0;
+}
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .25s transform, .25s border-color;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #8b5cf6;
+}
+
+.project-art {
+    height: 190px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 50% 40%, #56317b, #171020 62%, #0d0b11);
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: -.06em;
+    color: #c9c3d1;
+}
+
+.project-art-2 {
+    height: 190px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 50% 40%, #65402b, #19121a 65%, #0d0b11);    
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: -.06em;
+    color: #c9c3d1;
+}
+
+.project-art-3 {
+    height: 190px;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 50% 40%, #343c5e, #11131d 65%, #0d0b11);    
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: -.06em;
+    color: #c9c3d1;
+}
+
+.card-body {
+    padding: 19px;
+}
+
+.card h3 {
+    margin: 0 0 5px;
+    font-size: 1.12rem;
+    color: #c9c3d1;
+}
+
+.card p {
+    margin: 0;
+    color: #c9c3d1;
+    font-size: .9rem;
+}
+
+.tags {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.tag {
+    font-size: .72rem;
+    color: #d8b4fe;
+    border: 1px solid #6b3d8d77;
+    border-radius: 99px;
+    padding: 4px 9px;
+}
