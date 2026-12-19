@@ -51,6 +51,8 @@ nav {
     color: #160c20;
     font-weight: 750;
     box-shadow: 0 8px 34px #9333ea35;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
 }
 
 .btn:hover{
@@ -66,6 +68,8 @@ nav {
     font-weight: 750;
     box-shadow: 0 8px 34px #9333ea35;
     border: 2px solid  #9333ea;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
 
 }
 
@@ -294,4 +298,40 @@ h2 {
     display: flex;
     flex-wrap: nowrap;
     gap: 12rem;
+}
+
+.contact {
+    border: 1px solid #573276;
+    border-radius: 22px;
+    padding: 34px;
+    background: radial-gradient(ellipse at 90% 50%, #3b1858 0, transparent 45%), #110d17;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 10rem;
+}
+
+.contact-content{
+    min-width: 0;
+}
+
+.contact h2{
+    margin: 0;
+
+}
+
+.contact .hero-description{
+    margin: 12px 0 0;
+}
+
+.contact .btn {
+    padding: 18px 28px;
+    font-size: 1.3rem;
+}
+
+.pro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
